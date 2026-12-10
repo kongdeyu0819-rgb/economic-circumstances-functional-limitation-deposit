@@ -1,0 +1,30 @@
+﻿分析,队列,环节,指标,估计,E_value,E_value_CI限,备注
+E-value,CHARLS,M3卒中→Y功能受限,OR(每M3=1),2.2201,3.866,3.381,二分类结局，标准E-value；点估计与最接近无效的CI限各报一个
+E-value,CHARLS,直接分量(X每SD→Y),OR,1.2192,1.736,1.656,RD主结果对应的logit尺度；仅稳健性边界
+E-value(线性近似),CHARLS,X→M1抑郁,标准化均差d/每SD,0.0937,,,连续结局不适用标准E-value；线性近似 r*≈0.047（U与X、M1的相关需同时达此值方可抹去关联）
+E-value,NHIS,M3卒中→Y功能受限,OR(每M3=1),2.6932,4.829,4.824,二分类结局，标准E-value；点估计与最接近无效的CI限各报一个
+E-value,NHIS,直接分量(X每SD→Y),OR,1.3595,2.059,2.058,RD主结果对应的logit尺度；仅稳健性边界
+E-value(线性近似),NHIS,X→M1抑郁,标准化均差d/每SD,0.1919,,,连续结局不适用标准E-value；线性近似 r*≈0.096（U与X、M1的相关需同时达此值方可抹去关联）
+Imai-rho一阶近似,CHARLS,合成中介→Y,rho* (间接分量归零),0.046,,,"rho*=b/(sigma_y/sigma_m); a=0.0677, b=0.0314, sigma_y/sigma_m=0.685; 一阶近似，非mediation包完整实现"
+Imai-rho一阶近似,NHIS,合成中介→Y,rho* (间接分量归零),0.091,,,"rho*=b/(sigma_y/sigma_m); a=0.1263, b=0.0640, sigma_y/sigma_m=0.701; 一阶近似，非mediation包完整实现"
+X×M交互检验,CHARLS,outcome模型3个交互,"F(3,df)",9.06,3.778,,交互t最大=3.78; 判定=显著(触发四部分描述分解)
+四部分描述分解,CHARLS,X二分×合成中介,CDE/INTref/INTmed/PIE,0.0481,-0.00099,0.00233,PIE=0.02555; 合计=0.07499; 仅描述、不报新P值
+X×M交互检验,NHIS,outcome模型3个交互,"F(3,df)",236.116,18.933,,交互t最大=18.93; 判定=显著(触发四部分描述分解)
+四部分描述分解,NHIS,X二分×合成中介,CDE/INTref/INTmed/PIE,0.12617,0.00269,-0.00606,PIE=0.07385; 合计=0.19665; 仅描述、不报新P值
+H3-2020波gcomp,CHARLS2020,total,RD,3.638,2.778,4.449,"N=16163, 500次有效bootstrap; 上游X为同期设定（无t-1滞后）"
+H3-2020波gcomp,CHARLS2020,direct,RD,3.156,2.354,3.894,"N=16163, 500次有效bootstrap; 上游X为同期设定（无t-1滞后）"
+H3-2020波gcomp,CHARLS2020,seq,RD,0.482,0.192,0.755,"N=16163, 500次有效bootstrap; 上游X为同期设定（无t-1滞后）"
+H3-2020波gcomp,CHARLS2020,pm1,RD,0.045,-0.227,0.301,"N=16163, 500次有效bootstrap; 上游X为同期设定（无t-1滞后）"
+H3-2020波gcomp,CHARLS2020,pm2,RD,0.156,0.096,0.221,"N=16163, 500次有效bootstrap; 上游X为同期设定（无t-1滞后）"
+H3-2020波gcomp,CHARLS2020,pm3,RD,0.281,0.188,0.379,"N=16163, 500次有效bootstrap; 上游X为同期设定（无t-1滞后）"
+CHARLS加权对照,CHARLS加权,total,RD(pp),4.028,3.459,4.604,"N=34303, wtresp加权, 500次有效bootstrap"
+CHARLS加权对照,CHARLS加权,direct,RD(pp),2.577,1.999,3.107,"N=34303, wtresp加权, 500次有效bootstrap"
+CHARLS加权对照,CHARLS加权,seq,RD(pp),1.45,1.273,1.668,"N=34303, wtresp加权, 500次有效bootstrap"
+CHARLS加权对照,CHARLS加权,pm1,RD(pp),1.159,0.996,1.36,"N=34303, wtresp加权, 500次有效bootstrap"
+CHARLS加权对照,CHARLS加权,pm2,RD(pp),0.07,0.034,0.115,"N=34303, wtresp加权, 500次有效bootstrap"
+CHARLS加权对照,CHARLS加权,pm3,RD(pp),0.22,0.158,0.291,"N=34303, wtresp加权, 500次有效bootstrap"
+K6替代,NHIS,全链可跑性,完整链路,0.0,,,c3文件显示 X_ind_2021→M1_K6 β=-0.0065(P=.016)、M1_K6→M2 β=-0.0051(P=.068)、M3→Y行为空；方向与主线相反且链路不全，不能作为主线稳健性支持，仅记录
+就医行为代理竞争,CHARLS,M1→Y 加入M2_on_med前后,M1系数,0.01915,0.0191,-5e-05,加入降压药使用代理后 M1系数 0.01915→0.01910（变化-0.00005）; 两队列均无医保/可及性变量，只能部分代理
+原稿连乘对账,CHARLS,X→M1→M2→M3→Y乘积,乘积系数,3.385e-07,2.217e-07,4.766e-07,200次bootstrap MC 95%CI; 仅为原稿方法结果，不上抬为正式分量
+原稿连乘对账,NHIS,X→M1→M2→M3→Y乘积,乘积系数,6.828e-07,6.369e-07,7.236e-07,200次bootstrap MC 95%CI; 仅为原稿方法结果，不上抬为正式分量
+Harmonized版本一致性,CHARLS,字段可得性,状态,1.0,,,Harmonized 数据存在（1个文件），但未构建与本设计等价的X/M1/M2/M3/Y字段；列为后续取用项，本次不硬跑
