@@ -1,0 +1,72 @@
+{
+  "版本": "v1.0",
+  "冻结日期": "2026-12-08",
+  "seed": 20261208,
+  "bootstrap次数": 1000,
+  "尺度": "RD（Y二分类用LPM）；X按各队列SD标准化，系数=每增1SD的风险差",
+  "估计": "完整4方程 g-computation；总分量=reduced Y~X+C 的X系数；直接=outcome 的X系数；序列=总-直接",
+  "措辞": "统计分解，仅关联口径，不作因果/中介解释",
+  "识别假设": "顺序可忽略性等观察性假设不可验证，仅列 Limitations",
+  "限制": [
+    "X连续非0/1，1单位=1个波次内SD",
+    "CHARLS宏观失业率与波次FE共线",
+    "NHIS无PSU/层信息，按个体bootstrap并保留weight",
+    "CHARLS长表无权重列，未加权"
+  ],
+  "队列": [
+    {
+      "队列": "CHARLS",
+      "N": 35209,
+      "X原始SD": 1.7861801544806106,
+      "X列": "X_ind_lag",
+      "Y列": "Y_rehab_any",
+      "中介": [
+        "M1_cesd10",
+        "M2_hypertension",
+        "M3_stroke"
+      ],
+      "协变量": [
+        "female",
+        "age",
+        "rural"
+      ],
+      "固定效应": [
+        "wave"
+      ],
+      "权重": "无",
+      "聚类": "ID",
+      "seed": 20261208,
+      "bootstrap次数": 1000,
+      "数据文件": "output",
+      "用时秒": 24.1
+    },
+    {
+      "队列": "NHIS",
+      "N": 485310,
+      "X原始SD": 1.5725210421587097,
+      "X列": "X_ind",
+      "Y列": "Y_func_lim",
+      "中介": [
+        "M1_distress",
+        "M2_hypertension",
+        "M3_stroke"
+      ],
+      "协变量": [
+        "age",
+        "female",
+        "race"
+      ],
+      "固定效应": [],
+      "权重": "weight",
+      "聚类": "个体(按行)",
+      "seed": 20261208,
+      "bootstrap次数": 1000,
+      "数据文件": "output",
+      "用时秒": 375.2
+    }
+  ],
+  "数据hash": {
+    "charls_individual_long.csv": "25c0b24992aff252",
+    "nhis_individual_panel.csv": "426e63be40454f82"
+  }
+}
