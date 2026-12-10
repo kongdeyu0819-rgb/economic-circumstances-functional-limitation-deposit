@@ -1,0 +1,9 @@
+=== CHARLS M1_cesd10→Y（statsmodels OLS，FE=wave）===
+N=35209  b=0.019770  sigma_m=6.055974  sigma_y=0.417047  rho=0.2871
+主复算脚本同格： b=0.019770 sigma_m=6.055974 sigma_y=0.417047 rho=0.2871
+
+=== NHIS M2_hypertension→Y（statsmodels WLS，weight，无 FE）===
+N=485310  b=0.163726  sigma_m=0.410623  sigma_y=0.426014  rho=0.1578
+主复算脚本同格： b=0.163726 sigma_m=0.410623 sigma_y=0.426014 rho=0.1578
+
+结论：两条独立实现路径（自写正规方程 vs statsmodels 公式接口）在 b、sigma_m、sigma_y、rho 上一致。
