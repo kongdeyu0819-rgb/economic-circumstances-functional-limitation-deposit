@@ -4,14 +4,25 @@ All scripts are Python 3 with `numpy`, `pandas` and `statsmodels`. Paths are set
 top of each script (`DATADIR`, `OUTDIR`) as absolute Windows paths; edit them to your
 local layout before running. Random seed is `20261208` unless stated otherwise.
 
-## 0. Input panel
+## 0. Input panels
 
-`scripts/33_build_nhis_individual.py` rebuilds the NHIS individual panel from the IPUMS
-extract `nhis_00065.csv.gz`, carrying `serial`, `pernum`, `strata`, `psu` and `sampweight`
-through to the output. The CHARLS long panel (`charls_individual_long.csv`) is assembled
-from the harmonised CHARLS release; the construction script is not part of this deposit
-because it reads restricted wave files, but every variable used is named in the
-manuscript's Methods and in Table 1.
+Individual-level data are not redistributed. Both panels are rebuilt from the public
+releases listed in the README.
+
+```
+python scripts/31_build_charls_individual.py       # CHARLS long panel -> charls_individual_long.csv
+python scripts/35_build_charls2020_sensitivity.py  # CHARLS 2020 wave sensitivity -> charls2020_individual_long.csv
+python scripts/33_build_nhis_individual.py         # NHIS panel from IPUMS nhis_00065.csv.gz
+```
+
+`31_build_charls_individual.py` reads the Harmonized CHARLS file `H_CHARLS_D_Data.dta`
+(waves 1 to 4), builds the three-item exposure (non-employment, household debt,
+reversed household income) and writes the exposure lagged one wave. `35_` reads the raw
+CHARLS 2020 release; that wave has no total household debt item, so the 2020 exposure
+omits the debt component and is used only as a sensitivity analysis.
+`33_build_nhis_individual.py` rebuilds the NHIS panel and carries `serial`, `pernum`,
+`strata`, `psu` and `sampweight` through to the output, which is what makes the
+design-based variance in step 4 possible.
 
 ## 1. Main decomposition
 
@@ -64,5 +75,5 @@ python figures/fig2_panel_ab_recipe.py
 
 ## Reading order for the result notes
 
-`results/结果解读与结论_v1.md` → `results/纵向识别判读与结论_v1.md` →
-`results/单段rho_复核说明_v1.md` → `results/nhis_design_说明_v1.md`.
+`results/结果解读与结论_v1.md` -> `results/纵向识别判读与结论_v1.md` ->
+`results/单段rho_复核说明_v1.md` -> `results/nhis_design_说明_v1.md`.
