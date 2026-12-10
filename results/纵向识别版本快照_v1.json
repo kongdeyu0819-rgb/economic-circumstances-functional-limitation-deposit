@@ -1,0 +1,19 @@
+{
+  "seed": 20261208,
+  "脚本": "纵向识别分析_v1.py",
+  "日期": "2026-12-08",
+  "charls_hash": "25c0b24992aff252",
+  "nhis_hash": "426e63be40454f82",
+  "charls_rows": 60447,
+  "full_chain_rows": 32389,
+  "full_chain_ids": 14032,
+  "nhis_rows": 485919,
+  "主模型": "两向FE LPM within变换 + wave FE, CRVE by ID",
+  "暴露": "X_ind_lag (波次内z复合, 每+1=相对位置+1SD)",
+  "结局": "Y_rehab_any (RD尺度)",
+  "聚类": "ID",
+  "加权": "主分析不加权(wtresp仅记局限); NHIS用weight但SE按year",
+  "bootstrap": "无(FE为解析估计, 事件史logit MLE)",
+  "裁定": "SAP §10 六项已并入",
+  "运行等级": "已实跑 NOT 人工复核"
+}
