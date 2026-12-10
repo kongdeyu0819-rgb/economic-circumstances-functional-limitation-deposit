@@ -9,7 +9,7 @@ are withheld here to avoid interfering with peer review.
 
 | Directory | Contents |
 |---|---|
-| `scripts/` | Python analysis code, in the order listed in `REPRODUCE.md`. Covers panel assembly from IPUMS NHIS extracts, g-computation component decomposition, within-person fixed effects and event-history models, sensitivity bounds (E-value, single-segment Imai rho), within/between variance decomposition, and design-based variance for the NHIS complex sample. |
+| `scripts/` | Python analysis code, in the order listed in `REPRODUCE.md`. Covers panel assembly for both cohorts (`31_`, `33_`, `35_`), g-computation component decomposition, within-person fixed effects and event-history models, sensitivity bounds (E-value, single-segment Imai rho), within/between variance decomposition, and design-based variance for the NHIS complex sample. |
 | `results/` | Derived result tables and reading notes referenced in the manuscript: component decomposition, within-person specification ladder, event-history robustness, single-segment rho recheck and its cross-check, variance decomposition, NHIS design effects, version snapshots. |
 | `figures/` | Python recipes for Figure 1 and Figure 2. |
 
@@ -18,7 +18,9 @@ are withheld here to avoid interfering with peer review.
 Individual-level data are **not** redistributed in this deposit.
 
 - **CHARLS** (China Health and Retirement Longitudinal Study), Peking University.
-  Public release available to registered users at http://charls.pku.edu.cn.
+  Public release available to registered users at http://charls.pku.edu.cn. The deposit
+  reads the Harmonized CHARLS file `H_CHARLS_D_Data.dta` (waves 1 to 4) and the raw
+  2020 release.
 - **NHIS** (National Health Interview Survey), US National Center for Health Statistics.
   Public-use files at https://www.cdc.gov/nchs/nhis/; harmonised extracts via IPUMS NHIS
   at https://nhis.ipums.org. The analysis uses the IPUMS extract `nhis_00065`, whose
