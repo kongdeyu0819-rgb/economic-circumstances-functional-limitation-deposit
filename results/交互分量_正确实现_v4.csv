@@ -1,0 +1,15 @@
+﻿分析,队列,分量,指标,估计,CI下限,CI上限,有效bootstrap,N,备注
+交互gcomp分量,CHARLS,NDE0,RD(pp),2.934,2.453,3.392,500,35209,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,CHARLS,NDE1,RD(pp),3.059,2.533,3.528,500,35209,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,CHARLS,NIE0,RD(pp),1.406,1.253,1.577,500,35209,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,CHARLS,NIE1,RD(pp),1.53,1.357,1.704,500,35209,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,CHARLS,TE,RD(pp),4.465,3.905,4.938,500,35209,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,CHARLS,TE_reduced,RD(pp),4.285,3.77,4.738,500,35209,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+恒等式校验,CHARLS,NDE0+NIE1-TE / NDE1+NIE0-TE,差(pp),-0.0,-0.0,0.0,0,35209,两式均应≈0，验证交互分解内部一致
+交互gcomp分量,NHIS,NDE0,RD(pp),6.059,5.918,6.199,500,485310,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,NHIS,NDE1,RD(pp),5.969,5.823,6.114,500,485310,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,NHIS,NIE0,RD(pp),3.21,3.145,3.27,500,485310,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,NHIS,NIE1,RD(pp),3.12,3.063,3.173,500,485310,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,NHIS,TE,RD(pp),9.179,9.034,9.328,500,485310,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+交互gcomp分量,NHIS,TE_reduced,RD(pp),9.064,8.922,9.207,500,485310,含X×M交互;X=均值→均值+1SD;NDE(x)/NIE(x)为固定中介在X=x水平的分量
+恒等式校验,NHIS,NDE0+NIE1-TE / NDE1+NIE0-TE,差(pp),0.0,0.0,0.0,0,485310,两式均应≈0，验证交互分解内部一致
