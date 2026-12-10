@@ -1,0 +1,40 @@
+{
+  "title": "Between-person or within-person? Testing the interpretive boundary of economic circumstances and functional limitations in two national cohorts — data and code deposit",
+  "creators": [
+    {
+      "name": "Anonymous"
+    }
+  ],
+  "description": "Analysis code and derived result tables for a two-cohort study (CHARLS, China; NHIS, United States) testing whether the between-person association between economic circumstances and functional limitation holds within persons. The deposit contains the g-computation component decomposition, the within-person fixed-effects and event-history specification ladder, sensitivity bounds (E-value, single-segment Imai rho), the within/between variance decomposition of the exposure, design-based variance for the NHIS complex sample, and the figure recipes. Individual-level CHARLS and NHIS data are not redistributed; access routes to both sources are given in the README.",
+  "access_right": "open",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "health inequalities",
+    "functional limitation",
+    "fixed effects",
+    "between-person and within-person",
+    "methodological boundary",
+    "CHARLS",
+    "NHIS",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://charls.pku.edu.cn",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://nhis.ipums.org",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.cdc.gov/nchs/nhis/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ],
+  "version": "v1.0.0"
+}
