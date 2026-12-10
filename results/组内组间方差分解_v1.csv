@@ -1,0 +1,3 @@
+﻿样本,n_rows,n_persons,sd_total,sd_within,sd_between,within_share,within_between_sd_ratio,median_abs_dev,p95_abs_dev
+完整链样本(all waves),32389,14032,1.7775,1.0057,1.4657,0.3201,0.6861,0.5367,2.1528
+FE估计样本,32389,14032,1.7775,1.0057,1.4657,0.3201,0.6861,0.5367,2.1528
